@@ -1,10 +1,12 @@
+PYTHON ?= python3
+
 .PHONY: run test clean
 
 run:
-	py -3.11 -m src.main
+	$(PYTHON) -m src.main
 
 test:
-	py -3.11 -m pytest tests/ -v
+	$(PYTHON) -m pytest tests/ -v
 
 clean:
-	py -3.11 -c "import shutil; shutil.rmtree('__pycache__', ignore_errors=True)"
+	$(PYTHON) -c "import shutil; shutil.rmtree('__pycache__', ignore_errors=True)"
