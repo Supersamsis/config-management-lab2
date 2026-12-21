@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-py -3.11 -m src.main "$@"
+python3 -m src.main "$@"
